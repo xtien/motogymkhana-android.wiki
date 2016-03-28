@@ -43,3 +43,4 @@ You press "OK" after entering a time or updating penalty seconds. You typically 
 <p>The source code for the app and the server is available here in github. Feel free to help with creating new features, or to help us create an IOS app.</p>
 <h3>Terms and conditions</h3>
 <p>This is a volunteer open source project. We don't accept any responsibility for any consequences of the use of this app or our web site. You use the software at your own risk and at your own responsibility. You cannot hold the maker of this software liable for anything related to the softeware.</p>
+<p>This software is made available "as is". It is distrubuted under the <a href="http://www.apache.org/licenses/LICENSE-2.0">Apache Software License version 2.0</a></p>
