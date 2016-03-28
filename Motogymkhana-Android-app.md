@@ -5,5 +5,8 @@ This app shows results and rider info for Motogymkhana competitions. Currently, 
 <img src="http://www.gymcomp.com/screenshots/1.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 The country and season are shown in the upper right of the screen.</p>
 <p>The header shows the date of the race held, in the example April 5, 2015. </p>
-<p>The first column gives the start number (not yet filled in the example), then nationality of the rider, name of the rider, time (compensated for penalty seconds) of the first heat, time of the second heat.
+<p>The first column gives the start number (not yet filled in the example), then nationality of the rider, name of the rider, time (compensated for penalty seconds) of the first heat, time of the second heat.</p>
+<p>Swiping the screen gives you the next screen</p>
+<img src="http://www.gymcomp.com/screenshots/2.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
+
 
