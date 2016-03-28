@@ -32,5 +32,5 @@ Please ignore the buttons "2016" and "EU". They were used to convert old data to
 <img src="http://www.gymcomp.com/screenshots/22.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 <h3>Entering rider times and penalties</h3>
 <p>This screen (swipe right) shows you the riders and current times. You click a time box (gray area) to enter the time entry screen. After you entered a time, it may take a second or two for the time to show up here, because it is synchronized with the server before it shows here. In a rare case it doesn't show up, select "upload riders" in the menu. Be careful with this though, it shouldn't be necessary.
-
+<BR><BR><BR><BR>
 <img src="http://www.gymcomp.com/screenshots/23.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
