@@ -13,6 +13,6 @@ The country and season are shown in the upper right of the screen.</p>
 <BR><BR><BR><BR><BR><BR><BR><BR><BR><BR>
 <img src="http://www.gymcomp.com/screenshots/3.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 <p>The third screen (swipe right) shows the season results so far. This includes best n results of all riders so far. In 2015 in the Netherlands, n was 6 for 8 rounds of competition. </p>
-<BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR>
-
-<p>When you press the menu button (three dots upper right) you get access to "settings". Press "Settings" for the following screen</p><img src="http://www.gymcomp.com/screenshots/5.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
+<BR><BR><BR><BR><BR><BR><BR><BR>
+<img src="http://www.gymcomp.com/screenshots/5.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
+<p>When you press the menu button (three dots upper right) you get access to "settings". Press "Settings" for the following screen</p>
