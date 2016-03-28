@@ -6,13 +6,15 @@ This app shows results and rider info for Motogymkhana competitions. Currently, 
 The country and season are shown in the upper right of the screen.</p>
 <p>The header shows the date of the race held, in the example April 5, 2015. </p>
 <p>The first column gives the start number (not yet filled in the example), then nationality of the rider, name of the rider, time (compensated for penalty seconds) of the first heat, time of the second heat. A red square instead of a time means the rider has been disqualified in that heat.</p>
-<BR><BR><BR><BR><BR><BR>
+<BR><BR><BR><BR><BR><BR><BR><BR>
+<img src="http://www.gymcomp.com/screenshots/4.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
+<BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR>
 <img src="http://www.gymcomp.com/screenshots/2.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 <p>Swiping the screen gives you the next screen: the results for the current round of competion (in the screenshot, April 5, 2015)</p>
 <p>The number in the first column is the place achieved, second column nationality, then name, then best time compensated for penalty seconds.</p>
 <BR><BR><BR><BR><BR><BR><BR><BR><BR><BR>
 <img src="http://www.gymcomp.com/screenshots/3.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 <p>The third screen (swipe right) shows the season results so far. This includes best n results of all riders so far. In 2015 in the Netherlands, n was 6 for 8 rounds of competition. </p>
-<BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR>
+<BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR>
 <img src="http://www.gymcomp.com/screenshots/5.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 <p>When you press the menu button (three dots upper right) you get access to "settings". Press "Settings" for the following screen</p>
