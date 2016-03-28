@@ -1,3 +1,6 @@
 <h2>Motogymkhana Android app Admin manual</h2>
 <img src="http://www.gymcomp.com/screenshots/11.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
-<p>
+<p>There are a number of things you can do as an administrator. Most important is "Add Rider" and registering times. Please be aware that in admin mode, the app does not automatically download new results from the server. It assumes you are the only person entering times for your country, so there is no need to download data from the server. We advise to use only one copy of the app to register times and penalty seconds. If you use to, you'll have to manually download times to see the times entered by the other person. </p>
+<p>"Load Riders file" lets you put a file with riders and possibly times on your phone and upload it to the app. This is generally not needed. For "Upload dates" goes the same. </p>
+<p>"Text" lets you enter a status line that will be displayed on the web page as well as in the app. You can use this for urgent messages or anything you want to communicate with the riders or with the audience.</p>
+<p>"Admin Settings" lets you change the server you use. Contact us for the specifications of the server, or for your own copy of the server sofware. "Save Witty file" downloads the results in a format that can be read by Witty Timing equipment as is currently user in the Netherlands. This function is deprecated and will be removed from the app.</p>
