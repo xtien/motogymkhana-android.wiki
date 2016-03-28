@@ -14,7 +14,7 @@
 <h3>NB</h3>
 <p>The percentages for bib colors have not been implemented yet. They will be asap, then there will be an additional screen showing which riders have gathered how many points for a new bib, and which riders should be promoted to a new bib.</p><img src="http://www.gymcomp.com/screenshots/13.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px"><h3>Manage Rounds</h3>
 <p>This screen shows you the dates that you have set for rounds in your competition. You can add one with the "Add date" button, you can delete one by pressing the red cross on the left. You cannot change a date. Be aware that pressing the red cross button deletes the round, there is no confirmation popup. You can add rounds and delete rounds at will, but be careful when you have entered times for a round. When you delete a round for which times have been entered, these times will be lost. 
-<BR><BR><BR><BR><BR>
+<BR><BR><BR><BR><BR><BR><BR>
 <img src="http://www.gymcomp.com/screenshots/14.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 <h3>Adding a new rider, or updating rider info</h3>
 <p>In this screen, you can add a new rider, or edit the info for an existing rider. The latter you do by clicking the name of the rider in the registration screen. 
