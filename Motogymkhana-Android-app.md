@@ -19,3 +19,7 @@ The country and season are shown in the upper right of the screen.</p>
 <BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR>
 <img src="http://www.gymcomp.com/screenshots/6.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 <p>When you press the menu button (three dots upper right) you get access to "settings". Press "Settings" for the following screen</p>
+<p>You see three spinners. The first lets you select a race (a round in the current season). The second lets you select your country or region. Select "EU" for the European Championship. The third lets you select the season. During a season, the default will be the current season.</p>
+
+<BR><BR><BR><BR><BR>
+<h3>Administrator functions</p>
