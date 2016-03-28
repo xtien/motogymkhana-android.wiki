@@ -8,5 +8,5 @@ The country and season are shown in the upper right of the screen.</p>
 <p>The first column gives the start number (not yet filled in the example), then nationality of the rider, name of the rider, time (compensated for penalty seconds) of the first heat, time of the second heat.</p>
 <BR><BR><BR><BR><BR><BR>
 <img src="http://www.gymcomp.com/screenshots/2.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px"></p>
-<p>Swiping the screen gives you the next screen</p>
-
+<p>Swiping the screen gives you the next screen: the results for the current round of competion (in the screenshot, April 5, 2015)</p>
+<p>The number in the first column is the place achieved, second column nationality, then name, then best time compensated for penalty seconds.</p>
