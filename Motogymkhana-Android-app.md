@@ -10,7 +10,7 @@ The country and season are shown in the upper right of the screen.</p>
 <img src="http://www.gymcomp.com/screenshots/2.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 <p>Swiping the screen gives you the next screen: the results for the current round of competion (in the screenshot, April 5, 2015)</p>
 <p>The number in the first column is the place achieved, second column nationality, then name, then best time compensated for penalty seconds.</p>
-<BR><BR><BR><BR><BR><BR><BR><BR><BR><BR>
+<BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR><BR>
 <img src="http://www.gymcomp.com/screenshots/3.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 <p>The third screen (swipe right) shows the season results so far. This includes best n results of all riders so far. In 2015 in the Netherlands, n was 6 for 8 rounds of competition. </p>
 <BR><BR><BR><BR><BR><BR><BR><BR>
