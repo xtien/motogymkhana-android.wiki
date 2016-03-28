@@ -1,6 +1,6 @@
-# Motogymkhana Android app user manual #
+<h2>Motogymkhana Android app user manual</h2>
 This app shows results and rider info for Motogymkhana competitions. Currently, it is in use in the Netherlands and in the European Championship. 
-## Basic use ##
+<h3> Basic use</h3>
 <img src="http://www.gymcomp.com/screenshots/1.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 <p>The initial screen when you open the app shows you the list of riders for the country and season that has been set as default. After you install the app, the default country is Netherlands. 
 The country and season are shown in the upper right of the screen.</p>
@@ -22,4 +22,5 @@ The country and season are shown in the upper right of the screen.</p>
 <p>You see three spinners. The first lets you select a race (a round in the current season). The second lets you select your country or region. Select "EU" for the European Championship. The third lets you select the season. During a season, the default will be the current season.</p>
 
 <BR><BR><BR><BR><BR>
-<h3>Administrator functions</p>
+<h3>Administrator functions</h3>
+<p>In the menu where you found "Settings", you see an option "Admin". Select this to enter your password if you have administrator rights for your country or region. For help, see the `admin user manual`/</p>
