@@ -26,3 +26,7 @@ The number in the first row is a number that represents a member number or regis
 Please ignore the buttons "2016" and "EU". They were used to convert old data to the format of this app. They will be removed.<BR>
 "OK" confirms rider info. "Del" lets you delete this rider. Be careful, there is no confirmation popup.</p>
 <img src="http://www.gymcomp.com/screenshots/21.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
+<h3>Rider registration</h3>
+<p>In this screen, you register riders for a race. You select today's race in the settings screen, then here you check the first checkbox to register the rider for today. The second checkbox marks a rider as a "day rider", which means their results will be shown for today's race, but not in season results. We use this for letting a rider participate once or twice in a season on a "day pass". The "E" you can press to edit the rider info. </p>
+<p>The "Generate start numbers" options that we have seen before generates start numbers (column 2). You would typically use this once, after registering the riders. When a rider shows up after you have generated the start numbers, they get assigned "99" and start last. We're thinking of changing this behavior, please let us know how you'd like to have this. 
+<img src="http://www.gymcomp.com/screenshots/15.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
