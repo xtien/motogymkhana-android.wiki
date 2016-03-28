@@ -25,4 +25,4 @@ The number in the first row is a number that represents a member number or regis
 "Sharing with" allows you to enter a rider number with whom the rider is sharing a bike. This was introduced at the European championship in 2015, but it is now deprecated. It was used to plan the sequence of riders for there to be enough time to exchange bikes, but the procedure gets too complicated to keep supporting that. We will remove this feature from the app.<BR>
 Please ignore the buttons "2016" and "EU". They were used to convert old data to the format of this app. They will be removed.<BR>
 "OK" confirms rider info. "Del" lets you delete this rider. Be careful, there is no confirmation popup.</p>
-<img src="http://www.gymcomp.com/screenshots/15.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
+<img src="http://www.gymcomp.com/screenshots/21.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
