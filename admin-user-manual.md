@@ -17,5 +17,12 @@
 <BR><BR><BR><BR><BR><BR><BR>
 <img src="http://www.gymcomp.com/screenshots/14.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
 <h3>Adding a new rider, or updating rider info</h3>
-<p>In this screen, you can add a new rider, or edit the info for an existing rider. The latter you do by clicking the name of the rider in the registration screen. 
-
+<p>In this screen, you can add a new rider, or edit the info for an existing rider. The latter you do by clicking the name of the rider in the registration screen. <BR>
+The number in the first row is a number that represents a member number or registration number. You are free to choose this number, as long as every rider has a unique number. We will fix the app so that these numbers are automatically unique. First name and last name need no explanation, nor does gender.<BR>
+"Country" is the nationality of the rider. Generally, this is the same as the country for which you organize a competition. In the European championship the nationality is relevant. Also, in the NL competion we have a number of Belgian riders. <BR>
+"Bike" is a text field where you can put the make and type of the bike of the rider. This is optional. It is shown in the rider profile page in the app and on the web site. Same for text: an optional personal text from or by or about the rider. (There is a bug: the "bike" field should be bigger).<br>
+"bib" means the color of bib the rider is wearing. It can be yellow, green, blue or red. Currently, only yellow and green are used on the web site (the bib color shows in the results page). This will be fixed asap. Also, currently there is no "light green" bib color. <BR>
+"Sharing with" allows you to enter a rider number with whom the rider is sharing a bike. This was introduced at the European championship in 2015, but it is now deprecated. It was used to plan the sequence of riders for there to be enough time to exchange bikes, but the procedure gets too complicated to keep supporting that. We will remove this feature from the app.<BR>
+Please ignore the buttons "2016" and "EU". They were used to convert old data to the format of this app. They will be removed.<BR>
+"OK" confirms rider info. "Del" lets you delete this rider. Be careful, there is no confirmation popup.</p>
+<img src="http://www.gymcomp.com/screenshots/15.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
