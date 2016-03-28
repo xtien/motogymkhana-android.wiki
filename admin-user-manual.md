@@ -12,4 +12,4 @@
 "Number of rounds for new bib" means the number of points that a rider has to get for promoting to a new color. "4" means the rider needs to get a better than 105% result four times to get a blue bib. (There's a typo, it should say "number of points" rather than "number of rounds").<BR>
 "Number of rounds for season results" means the following: if you have 8 races in a season, setting this number to 6 means the best 6 results will count for Season Results. </p>
 <h3>NB</h3>
-<p>The percentages for bib colors have not been implemented yet. They will be asap, then there will be an additional screen showing which riders have gathered how many points for a new bib, and which riders should be promoted to a new bib.</p>
+<p>The percentages for bib colors have not been implemented yet. They will be asap, then there will be an additional screen showing which riders have gathered how many points for a new bib, and which riders should be promoted to a new bib.</p><img src="http://www.gymcomp.com/screenshots/13.png" width="225px" height="409px" align="right" hspace="30px" vspace="10px">
