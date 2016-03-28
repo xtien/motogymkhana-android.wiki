@@ -23,4 +23,4 @@ The country and season are shown in the upper right of the screen.</p>
 
 <BR><BR><BR><BR><BR>
 <h3>Administrator functions</h3>
-<p>In the menu where you found "Settings", you see an option "Admin". Select this to enter your password if you have administrator rights for your country or region. For help, see the `admin user manual`/</p>
+<p>In the menu where you found "Settings", you see an option "Admin". Select this to enter your password if you have administrator rights for your country or region. For help, see the admin user manual[Admin user guide](admin)/</p>
