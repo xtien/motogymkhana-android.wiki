@@ -1,3 +1,8 @@
 <h2>Motogymkhana Android app user manual</h2>
 <p>This app shows results and rider info for Motogymkhana competitions. Currently, it is in use in the Netherlands and in the European Championship. </p>
-<p>The app shows you results of Motogymkhana races. Results are live updated during a race. Results are also available at [[gymcomp.com|https://www.gymcomp.com]]</p>
+<p>The app shows you results of Motogymkhana races. Results are live updated during a race. Results are also available at [[gymcomp.com|https://www.gymcomp.com]]</p>.
+<p>The app uses<ul>
+<li>Ormlite
+<li>Toothpick
+</ul>
+</p>
