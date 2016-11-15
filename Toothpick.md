@@ -6,7 +6,7 @@ compile 'com.github.stephanenicolas.toothpick:smoothie:1.0.1
 apt 'com.github.stephanenicolas.toothpick:toothpick-compiler:1.0.1
 ```
 
-In your application, you activate Toothpick by opening a Scope, and installing your modules:
+In your application class, you activate Toothpick by opening a Scope, and installing your modules:
 ```
 Scope appScope = Toothpick.openScope(Constants.DEFAULT_SCOPE);
 appScope.installModules(new GymkhanaModule(getApplicationContext()), new LiveModule(getApplicationContext()));
