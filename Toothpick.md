@@ -21,6 +21,9 @@ Toothpick.inject(this, scope);
 ```
 This makes Toothpick go through your Activity, find members that are annotated with `@Inject` and inject implementations for those members as specified by the bindings in your Module files. Those implementations need to have an empty constructor or a constructor annotated with `@Inject`. If the injected implementations have members annotated with `@Inject` themselves, Toothpick injects those too. 
 
+There are two ways to inject implementations into your classes. One is by annotating your members with `@Inject`. The other is by putting the classes you want to inject in the constructor of your class and annotate the constructor with `@Inject`. You need to do it this way if you need a class implementation in the constructor. 
+
+
 There is a special case for cyclic injection. In the app, you can see that Ridermanager has SettingsManager injected, and SettingsManager has RiderManager injected. Without a special provision, this would make Toothpick cycle through these injections forever. If you replace
 ```
 @Inject
