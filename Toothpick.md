@@ -19,3 +19,17 @@ scope = Toothpick.openScopes(Constants.DEFAULT_SCOPE, this);
 super.onCreate(savedInstanceState);
 Toothpick.inject(this, scope);
 ```
+This makes Toothpick go through your Activity, find members that are annotated with `@Inject` and inject implementations for those members as specified by the bindings in your Module files. Those implementations need to have an empty constructor or a constructor annotated with `@Inject`. If the injected implementations have members annotated with `@Inject` themselves, Toothpick injects those too. 
+
+There is a special case for cyclic injection. In the app, you can see that Ridermanager has SettingsManager injected, and SettingsManager has RiderManager injected. Without a special provision, this would make Toothpick cycle through these injections forever. If you replace
+```
+@Inject
+protected RiderManager riderManager;
+```
+by
+```
+@Inject
+protected Lazy<RiderManager> riderManager;
+```
+Toothpick does "lazy injection", that is, it first injects an instance and only when it's used, it injects its dependencies. Be careful with this and avoid it if possible. Also, you cannot use lazy injection on constructor injection as far as I know. 
+
