@@ -48,3 +48,6 @@ scope = Toothpick.openScopes(Constants.DEFAULT_SCOPE, this);
 Toothpick.inject(this, scope);
 ```
 in the constructor of your class. In the Motogymkhana app, this is done in TotalsListAdapter. TotalsListAdapter has a constructor that passes the current Activity, so it can't do the "ordinary" injection. The Collection of Riders could be removed from the constructor, if we have the adapter make the API call itself. 
+
+<h3>Scopes</h3>
+The Motogymkhana app uses only one Scope. You can have multiple scopes for different sections of your app, or for different Activities. For each Scope you can define separate bindings in a Module file for that scope. See [[here|https://github.com/stephanenicolas/toothpick/wiki/Scopes]]
