@@ -2,12 +2,25 @@
 This app shows results and rider info for Motogymkhana competitions. Currently, it is in use in the Netherlands and in the European Championship. 
 
 The app shows you results of Motogymkhana races. Results are live updated during a race. Results are also available at [[gymcomp.com|https://www.gymcomp.com]].
-<p>The app uses<ul>
+
+The app uses<ul>
 <li>[[Ormlite|http://ormlite.com/]]
-<li>[[Toothpick|https://github.com/stephanenicolas/toothpick]]
 <li>[[Butterknife|http://jakewharton.github.io/butterknife/]]
 <li>[[Robolectric|http://robolectric.org/]]
+<li>[[Toothpick|https://github.com/stephanenicolas/toothpick]]
 </ul>
-</p>
+
 <h3>Ormlite</h3>
+Ormlite is an ORM library for Android. Using ORM makes maintenance of your app database code easier and more straitghtforward. 
+
+<h3>Butterknife</h3>
+Butterknife lets you inject Views in your Activities and Fragments so your code looks less cluttered.
+
+<h3>Robolectric</h3>
+Robolectric is a unit testing framework that allows you to test classes independent of Fragments and/or Activities while they still have a context. Robolectric creates a mock context that uses the resources and everything of your app. I use separate modules for dependency injection in unit tests, which allows me to mock API calls and test Http code without having to access the API in my unit tests.
+
+<h3>Toothpick</h3>
+From 2009, I used have RoboGuice for dependency injection. RoboGuice is a library that wraps [[Google Guice}https://github.com/google/guice]] and makes it suitable for Android. Roboguice is now deprecated. The last working version (it still works) is 4.0, you can find that at the Roboguice github page as branch rg-4-final.
+
+Roboguice was replaced by Toothpick by Stephane Nicolas, based on his knowledge of and experience with Roboguice (afaik). 
 
