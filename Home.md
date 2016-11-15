@@ -4,5 +4,7 @@
 <p>The app uses<ul>
 <li>[[Ormlite|http://ormlite.com/]]
 <li>[[Toothpick|https://github.com/stephanenicolas/toothpick]]
+<li>[[Butterknife|http://jakewharton.github.io/butterknife/]]
+<li>[[Robolectric|http://robolectric.org/]]
 </ul>
 </p>
