@@ -21,6 +21,12 @@ Toothpick.inject(this, scope);
 ```
 This makes Toothpick go through your Activity, find members that are annotated with `@Inject` and inject implementations for those members as specified by the bindings in your Module files. Those implementations need to have an empty constructor or a constructor annotated with `@Inject`. If the injected implementations have members annotated with `@Inject` themselves, Toothpick injects those too. 
 
+Don't forget to add
+```
+Toothpick.closeScope(this);
+```
+to the onDestroy method of your activity. Omitting this will give you a memory leak. 
+
 There are two ways to inject implementations into your classes. One is by annotating your members with `@Inject`. The other is by putting the classes you want to inject in the constructor of your class and annotate the constructor with `@Inject`. You need to do it this way if you need a class implementation in the constructor. 
 
 
@@ -36,3 +42,9 @@ protected Lazy<RiderManager> riderManager;
 ```
 Toothpick now does "lazy injection", that is, it first injects an instance and only when it's used, it injects its dependencies. Be careful with this and avoid it if possible. Also, you cannot use lazy injection on constructor injection as far as I know. 
 
+Not all classes are members of activities or fragments or members of members. Sometimes it is convenient to inject dependencies into those classes as well. You can do that in the same way as you inject members in an Actiivty. Just include
+```
+scope = Toothpick.openScopes(Constants.DEFAULT_SCOPE, this);
+Toothpick.inject(this, scope);
+```
+in the constructor of your class. In the Motogymkhana app, this is done in TotalsListAdapter. TotalsListAdapter has a constructor that passes the current Activity, so it can't do the "ordinary" injection. The Collection of Riders could be removed from the constructor, if we have the adapter make the API call itself. 
