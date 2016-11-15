@@ -34,5 +34,5 @@ by
 @Inject
 protected Lazy<RiderManager> riderManager;
 ```
-Toothpick does "lazy injection", that is, it first injects an instance and only when it's used, it injects its dependencies. Be careful with this and avoid it if possible. Also, you cannot use lazy injection on constructor injection as far as I know. 
+Toothpick now does "lazy injection", that is, it first injects an instance and only when it's used, it injects its dependencies. Be careful with this and avoid it if possible. Also, you cannot use lazy injection on constructor injection as far as I know. 
 
