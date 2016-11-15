@@ -51,4 +51,4 @@ in the constructor of your class. In the Motogymkhana app, this is done in Total
 
 <h3>Scopes</h3>
 The Motogymkhana app uses only one Scope. You can have multiple scopes for different sections of your app, or for different Activities. For each Scope you can define separate bindings in a Module file for that scope. See [[here|https://github.com/stephanenicolas/toothpick/wiki/Scopes]].
-You can select a Scope via an annotation, like when you use the `@Singeton` annotation on your class, Toothpick will create only one instance for that class. More info [[here|https://github.com/stephanenicolas/toothpick/wiki/Scoped-&-Unscoped%20Bindings]]
+You can select a Scope via an annotation, like when you use the `@Singeton` annotation on your class, Toothpick will create only one instance for that class. More info [[here|https://github.com/stephanenicolas/toothpick/wiki/Scoped-&-Unscoped%20Bindings]].
