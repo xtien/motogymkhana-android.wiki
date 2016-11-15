@@ -20,7 +20,7 @@ Butterknife lets you inject Views in your Activities and Fragments so your code 
 Robolectric is a unit testing framework that allows you to test classes independent of Fragments and/or Activities while they still have a context. Robolectric creates a mock context that uses the resources and everything of your app. I use separate modules for dependency injection in unit tests, which allows me to mock API calls and test Http code without having to access the API in my unit tests.
 
 <h3>Toothpick</h3>
-From 2009, I used have RoboGuice for dependency injection. RoboGuice is a library that wraps [[Google Guice}https://github.com/google/guice]] and makes it suitable for Android. Roboguice is now deprecated. The last working version (it still works) is 4.0, you can find that at the Roboguice github page as branch rg-4-final.
+From 2009, I used have RoboGuice for dependency injection. RoboGuice is a library that wraps [[Google Guice|https://github.com/google/guice]] and makes it suitable for Android. Roboguice is now deprecated. The last working version (it still works) is 4.0, you can find that at the Roboguice github page as branch rg-4-final.
 
 Roboguice was replaced by Toothpick by Stephane Nicolas, based on his knowledge of and experience with Roboguice (afaik). 
 
