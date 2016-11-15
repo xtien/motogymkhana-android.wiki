@@ -24,3 +24,5 @@ From 2009, I used have RoboGuice for dependency injection. RoboGuice is a librar
 
 Roboguice was replaced by Toothpick by Stephane Nicolas, based on his knowledge of and experience with Roboguice (afaik). 
 
+[[Here|https://speakerdeck.com/stephanenicolas/toothpick-a-fresh-approach-to-dependency-injection-di-on-android]] is a comprehensive presentation about Toothpick and how to use it.
+
