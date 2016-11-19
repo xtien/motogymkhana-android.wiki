@@ -52,3 +52,10 @@ in the constructor of your class. In the Motogymkhana app, this is done in Total
 <h3>Scopes</h3>
 The Motogymkhana app uses only one Scope. You can have multiple scopes for different sections of your app, or for different Activities. For each Scope you can define separate bindings in a Module file for that scope. See [[here|https://github.com/stephanenicolas/toothpick/wiki/Scopes]].
 You can select a Scope via an annotation, like when you use the `@Singeton` annotation on your class, Toothpick will create only one instance for that class. More info [[here|https://github.com/stephanenicolas/toothpick/wiki/Scoped-&-Unscoped%20Bindings]].
+
+<h3>Testing</h3>
+If you want to inject dependencies into your unit tests, add 
+```
+testApt 'com.github.stephanenicolas.toothpick:toothpick-compiler:1.0.1
+```
+to your gradle build file. This will make ToothPick's annotation processor pick up your tests for injection. Use `androidTestApt` for Android instrumentation tests.
