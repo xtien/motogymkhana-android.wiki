@@ -71,3 +71,9 @@ You also may need to override the getAppManifest method:
 ```
 
 so Robolectric will find manifest, resources and assets in the right place. 
+
+In the latest versions of Android Studio, the assets aren't packaged the way they used to be. I now get the assets for Robolectric via the src folder. 
+```
+public static final String ROBO_BASE_DIR = "build/intermediates";
+public static final String ROBO_ASSETS_DIR = "src";
+```
