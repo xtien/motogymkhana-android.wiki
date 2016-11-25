@@ -50,8 +50,8 @@ You also may need to override the getAppManifest method:
             }
 
             FileFsFile assets;
-            if (FileFsFile.from(new String[]{TestConstants.ROBO_BASE_DIR, "assets"}).exists()) {
-                assets = FileFsFile.from(new String[]{TestConstants.ROBO_BASE_DIR, "assets", flavor, type});
+            if (FileFsFile.from(new String[]{TestConstants.ROBO_ASSETS_DIR, type, "assets"}).exists()) {
+                assets = FileFsFile.from(new String[]{TestConstants.ROBO_ASSETS_DIR, type, "assets"});
             } else {
                 assets = FileFsFile.from(new String[]{TestConstants.ROBO_BASE_DIR, "bundles", flavor, type, "assets"});
             }
