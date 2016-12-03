@@ -23,3 +23,10 @@ liveTestScope.installModules(new GymkhanaModule(getApplicationContext()), new Te
 ```
 
 In the Motogymkhana project, there are tests against the live server, and tests that use FakeHttp to mock server data. They use different injection scopes.
+
+If Robolectric complains about assets not being available, first check the version of Android you compile against. I've noticed that version 23 has issues with packaging assets into the build folder.
+Also, if you have issues with the package name, you can specify the package name in the @Config annotation in the test class:
+
+```
+@Config(packageName = "eu.motogymkhana.competition", constants = BuildConfig.class, sdk = 21)
+```
