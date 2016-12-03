@@ -5,3 +5,20 @@ In order to inject dependencies with Robolectric, put these two lines in your te
 Scope scope = Toothpick.openScope(Constants.TEST_SCOPE);
 Toothpick.inject(this, scope);
 ```
+
+Robolectric creates an application object based on a class TestMotoGymkhanaApplication (in our project). In that class, you put the lines
+```
+Scope testScope = Toothpick.openScope(Constants.TEST_SCOPE);
+testScope.installModules(new GymkhanaModule(getApplicationContext()), new TestModule(getApplicationContext()));
+```
+
+You can create different configurations allowing for different injected implementations by creating different scopes with Toothpick:
+```
+Scope testScope = Toothpick.openScope(Constants.TEST_SCOPE);
+testScope.installModules(new GymkhanaModule(getApplicationContext()), new TestModule(getApplicationContext()));
+
+Scope liveTestScope = Toothpick.openScope(Constants.LIVE_TEST_SCOPE);
+liveTestScope.installModules(new GymkhanaModule(getApplicationContext()), new TestLiveServerModule
+                (getApplicationContext()));
+ ```
+ 
