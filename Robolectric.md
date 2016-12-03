@@ -2,7 +2,6 @@
 
 In order to inject dependencies with Robolectric, put these two lines in your test classes:
 ```
-      Scope scope = Toothpick.openScope(Constants.TEST_SCOPE);
-        Toothpick.inject(this, scope);
-
+Scope scope = Toothpick.openScope(Constants.TEST_SCOPE);
+Toothpick.inject(this, scope);
 ```
