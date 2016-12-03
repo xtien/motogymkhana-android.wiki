@@ -20,5 +20,6 @@ testScope.installModules(new GymkhanaModule(getApplicationContext()), new TestMo
 Scope liveTestScope = Toothpick.openScope(Constants.LIVE_TEST_SCOPE);
 liveTestScope.installModules(new GymkhanaModule(getApplicationContext()), new TestLiveServerModule
                 (getApplicationContext()));
- ```
- 
+```
+
+In the Motogymkhana project, there are tests against the live server, and tests that use FakeHttp to mock server data. They use different injection scopes.
