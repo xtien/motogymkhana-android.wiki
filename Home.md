@@ -28,3 +28,6 @@ Roboguice was replaced by Toothpick by Stephane Nicolas, based on his knowledge 
 
 [[Here|https://speakerdeck.com/stephanenicolas/toothpick-a-fresh-approach-to-dependency-injection-di-on-android]] is a comprehensive presentation about Toothpick and how to use it.
 
+<h3>Server project</h3>
+This is the github page for the API server: https://github.com/xtien/motogymkhana-server
+and for the web GUI: https://github.com/xtien/motogymkhana-server-ui
